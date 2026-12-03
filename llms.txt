@@ -13,10 +13,10 @@
 - HVAC contractor
 
 ## Guides
-- [Plumbing Repair Austin for Homes and Businesses](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/plumbing-repair-austin/): Get Plumbing Repair Austin homeowners need for leaks, faulty fixtures, or other problems. Call Taylor Brothers Plumbing & HVAC in Austin to discuss repairs.
-- [Austin Plumber for Home Repairs and Installations](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/austin-plumber/): Austin Plumber service for home repairs, upkeep, and installations in Austin, Texas. Call Taylor Brothers Plumbing & HVAC to discuss your needs today.
 - [Plumbing Contractor Austin for Home Projects](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/plumbing-contractor-austin/): Plumbing Contractor Austin for residential and commercial plumbing work in Austin, Texas. Call Taylor Brothers Plumbing & HVAC to plan your project.
+- [Austin Plumber for Home Repairs and Installations](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/austin-plumber/): Austin Plumber service for home repairs, upkeep, and installations in Austin, Texas. Call Taylor Brothers Plumbing & HVAC to discuss your needs today.
 - [Plumbing Company Austin Homeowners Can Call](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/plumbing-company-austin/): Find a Plumbing Company Austin homeowners can call for residential or commercial plumbing. Contact Taylor Brothers Plumbing & HVAC in Austin today.
+- [Plumbing Repair Austin for Homes and Businesses](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/plumbing-repair-austin/): Get Plumbing Repair Austin homeowners need for leaks, faulty fixtures, or other problems. Call Taylor Brothers Plumbing & HVAC in Austin to discuss repairs.
 - [Top Plumber in Austin for Home Plumbing Help](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/top-plumber-in-austin/): Top Plumber in Austin for home and business plumbing needs, with help available day and night. Call Taylor Brothers Plumbing & HVAC today for service.
 - [Best Plumber Austin for Practical Home Plumbing Help](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/best-plumber-austin/): Best Plumber Austin for clear repair, maintenance, and installation guidance in Austin, Texas. Call Taylor Brothers Plumbing & HVAC to get started.
 - [Top Rated Plumber Austin for Home Plumbing Needs](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/top-rated-plumber-austin/): Top Rated Plumber Austin help for repairs, maintenance, and installations in Austin, Texas. Call Taylor Brothers Plumbing & HVAC to discuss your plumbing need
@@ -25,6 +25,7 @@
 - [Experienced Plumber Austin Residents Can Consult](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/experienced-plumber-austin/): Need an Experienced Plumber Austin homeowners can consult? Get help with plumbing repairs, installs, and upgrades in Austin. Call Taylor Brothers Plumbing & H
 
 ## Newsroom
+- [Taylor Brothers' New Austin Plumbing Guide Comes With Video and Audio](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/news/2026-12-03-taylor-brothers-new-austin-plumbing-guide-comes/): Taylor Brothers Plumbing & HVAC has released an Austin plumbing guide, with a video on YouTube, a podcast episode and audio on SoundCloud. (2026-12-03)
 - [Austin Residents and Businesses Get Plumbing Repair Guide From Taylor Brothers](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/news/2026-12-03-austin-residents-and-businesses-get-plumbing/): Taylor Brothers Plumbing & HVAC released a Plumbing Repair Austin guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-03)
 - [Taylor Brothers' New Guide Introduces Austin Readers to Its Plumbing Services](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/news/2026-12-03-taylor-brothers-new-guide-introduces-austin/): Taylor Brothers Plumbing & HVAC has published an Austin plumbing guide with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-03)
 - [Taylor Brothers Plumbing & HVAC Shares New Plumber Austin Information](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/news/2026-11-10-taylor-brothers-plumbing-hvac-shares-new-plumber/): Taylor Brothers Plumbing & HVAC has published new Plumber Austin information in a YouTube video, a podcast episode and a SoundCloud audio version. (2026-11-10)
@@ -38,4 +39,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/taylor-brothers-plumbing-and-hvac-austin/news/rss.xml)
-- [Main resource site](https://taylor-brothers-austin-plumbing.localbusinesses1.chatgpt.site)
+- [Main resource site](https://taylor-brothers-austin-plumbing.localbusinesses1.chatgpt.site/news/2026-12-03-new-taylor-brothers-guide-helps-austin-readers-sort-through/)
